@@ -10,3 +10,10 @@
 
 `leader-c` fzf navigation through commits
 
+## Tagbar [(Doc)](https://github.com/preservim/tagbar/blob/master/doc/tagbar.txt)
+
+`M-t` to toggle Tagbar
+
+While in Tagbar window press `p` to jump to definition.
+
+
