@@ -10,6 +10,11 @@
 
 `leader-c` fzf navigation through commits
 
+
+## Buffer
+
+`:bd [N]` Unload buffer [N] (default: current buffer) and delete it from the buffer list.
+
 ## Tagbar [(Doc)](https://github.com/preservim/tagbar/blob/master/doc/tagbar.txt)
 
 `M-t` to toggle Tagbar
