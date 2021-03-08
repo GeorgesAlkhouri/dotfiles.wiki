@@ -10,6 +10,10 @@
 `C-b :splitw -bfh` Places a full length pane on the left side of our window with a horizontal split.
 
 
+## Move pane to new window
+
+`C-b + !` Break active pane into new window.
+
 ## Sources
 
 - https://gist.github.com/sdondley/b01cc5bb1169c8c83401e438a652b84e
