@@ -1,3 +1,8 @@
+## Navigation
+
+`C-b + n` Next window
+
+`C-b + p` Previous window
 
 ## Basic split window options
 
