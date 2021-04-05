@@ -7,3 +7,5 @@
 `SPC *` - search project with symbol under the cursor
 
 `SPC s s` - fuzzy search file (`CTRL j` and `CTRL k` to navigate cursor up and down in buffer)
+
+`SPC j j` - use [avy](https://github.com/abo-abo/avy) to jump in file
