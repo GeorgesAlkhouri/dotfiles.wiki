@@ -2,6 +2,8 @@
 
 `SPC p p` - jump to project
 
+`SPC p f` - find file in project
+ 
 `SPC /` - search project (grep, rg, ...)
 
 `SPC *` - search project with symbol under the cursor
