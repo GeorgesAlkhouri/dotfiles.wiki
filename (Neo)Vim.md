@@ -1,3 +1,7 @@
+## Text
+
+`%` on a parentheses to find the matching counter part
+
 ## Navigation
 
 `C-f` fzf navigation through files
