@@ -1,3 +1,7 @@
+## Projects
+
+`SPC p R` - Search and replace for the entire project
+
 ## Navigation 
 
 `SPC p p` - jump to project
