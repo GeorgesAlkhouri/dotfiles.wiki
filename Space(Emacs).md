@@ -1,3 +1,9 @@
+If not otherwise said, all commands are for normal mode.
+
+## Evil
+
+`o` - (Smart) new line  
+
 ## Projects
 
 `SPC p R` - Search and replace for the entire project
