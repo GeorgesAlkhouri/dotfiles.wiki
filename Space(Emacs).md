@@ -2,7 +2,7 @@ If not otherwise said, all commands are for normal mode.
 
 ## Org
 
-`M-[j|k]` - Move subtree [up|down] or move table row [up|down].
+`M-[j|k]` - Move subtree [up|down] or move table row [up|down].  
 `M-[h|l]` - [Promote|Demote] heading, list item at point or move table column left
 
 ## Evil
