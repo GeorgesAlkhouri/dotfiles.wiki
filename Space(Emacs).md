@@ -1,4 +1,8 @@
 If not otherwise said, all commands are for normal mode.
+## Shell Buffer
+
+In current shell buffer do:  
+`SPC RET rename-uniquely RET SPC-'` - New shell buffer
 
 ## Org
 
