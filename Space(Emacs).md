@@ -1,4 +1,9 @@
 If not otherwise said, all commands are for normal mode.
+
+## Dired 
+
+`+` - Create directory
+
 ## Shell Buffer
 
 In current shell buffer do:  
